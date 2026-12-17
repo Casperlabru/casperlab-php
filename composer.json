@@ -1,0 +1,36 @@
+{
+    "name": "casperlab/sdk",
+    "description": "PHP client for the CasperLab API",
+    "type": "library",
+    "homepage": "https://lk.casperlab.ru/docs/api",
+    "require": {
+        "php": "^8.3",
+        "ext-curl": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "CasperLab\\": "src/"
+        }
+    },
+    "scripts": {
+        "test": "@php vendor/bin/phpunit --bootstrap vendor/autoload.php tests",
+        "test:live": "@php tests/live.php"
+    },
+    "archive": {
+        "exclude": [
+            "/vendor",
+            "/.github",
+            "/dist",
+            "/composer.lock",
+            "/.phpunit.cache",
+            "/.gitignore"
+        ]
+    },
+    "license": "MIT",
+    "support": {
+        "source": "https://github.com/Apelsin2020/casperlab-php"
+    }
+}
